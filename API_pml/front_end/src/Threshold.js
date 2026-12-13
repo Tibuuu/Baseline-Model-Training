@@ -23,7 +23,7 @@ const cell = (value, rowTotal,good) => {
         const ConfusionMatrix = ({cm, threshold}) => {
             if(!cm) return null;
             const negTotal = cm.tn + cm.fp;
-            const posTotal= cm.fn +cm.tp;
+            /*const posTotal= cm.fn +cm.tp;*/
             return (
                 <div>
                     <h3>Confusion matrix at threshold: {threshold} </h3>
