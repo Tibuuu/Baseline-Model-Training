@@ -1,7 +1,8 @@
 import { useState, useEffect } from "react";
 import useFetch from "./useFetch";
 import {
-    ResponsiveContainer,LineChart,Line,XAxis,YAxis,Tooltip,Legend,ReferenceLine} from "recharts"
+    ResponsiveContainer,LineChart,Line,XAxis,YAxis,Tooltip,Legend,ReferenceLine} from "recharts";
+import PredictForm from "./PredictForm";
 
 const num= (x,d = 2) => (typeof x=== "number" ? x.toFixed(d) : "n/a");
 const pc = (x) => (typeof x=== "number" ? (x*100).toFixed(1)+"%": "n/a");
@@ -187,9 +188,13 @@ const Threshold = () => {
          {shown && (
             <ConfusionMatrix cm={shown.confusion_matrix} threshold={shown.threshold}/>
          )}
-
+            <div>
+            <PredictForm threshold={shown ? shown.threshold : null} />
          </div>
         
+         </div>
+
+         
            
 
     );

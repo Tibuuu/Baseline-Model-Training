@@ -46,6 +46,13 @@ const FeatureImportance = () => {
                                 </p>
                             )}
 
+                            <p> <b>{top3[0]?.feature}</b> needs to be discussed because of its importance. This feature measures
+                                the average value of the pages a visitor saw before a transaction. This feature is a great example of
+                                how a high importance of a feature cam be problematic. When the differency is this big, going from 0.55 from page values
+                                to a 0.05 to the next feature, instead of looking to the whole feature the models are gonna try to predict mainly on just this feature,
+                                giving target leakage. This feature is also a bit problematic when the visitor is still making a purchase browsing through a page,
+                                because the metric value won't exist until the client is finished.</p>
+
                             <h3>Ranking</h3>
                             <table className="metrics-table">
                                 <thead>
